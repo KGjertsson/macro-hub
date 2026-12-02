@@ -1,6 +1,6 @@
-# `ship` config: macro-hub
+# `land` config: macro-hub
 
-Read by the `ship` skill. Everything here applies only to this repository.
+Read by the `land` skill. Everything here applies only to this repository.
 
 ## Before starting
 
